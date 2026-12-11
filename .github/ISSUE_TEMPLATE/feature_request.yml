@@ -1,0 +1,155 @@
+name: Feature Request
+description: Suggest an improvement or new feature for Project Limit Five.
+title: "[FEATURE]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for contributing to the development of
+        Project Limit Five.
+
+        New features should provide a meaningful benefit
+        without introducing unnecessary complexity.
+
+        Suggestions are welcome even if they challenge
+        existing design decisions.
+
+  - type: input
+    id: project-version
+    attributes:
+      label: Project Limit Five Version
+      placeholder: "0.8.16"
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Feature Category
+      options:
+        - Control Center
+        - SP Overlay
+        - Ruleset
+        - Gameplay
+        - Installation
+        - Multiplayer
+        - Compatibility
+        - Accessibility
+        - Playtesting Tools
+        - Gameplay Statistics
+        - Example Decks
+        - Strategic Duel Puzzles
+        - Documentation
+        - Community Features
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Current Limitation
+      description: Explain the problem that your proposed feature would address.
+      placeholder: |
+        What is currently missing?
+        What limitation have you encountered?
+        Why is an improvement desirable?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Feature
+      description: Describe the functionality or improvement you would like to see.
+    validations:
+      required: true
+
+  - type: textarea
+    id: benefits
+    attributes:
+      label: Expected Benefits
+      description: Explain how the proposed feature would improve Project Limit Five.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: design-principles
+    attributes:
+      label: Relevant Design Principles
+      description: Select the principles supported by your proposal, if applicable.
+      options:
+        - label: Limit Execution Complexity
+        - label: Encourage Decision Complexity
+        - label: Promote Strategic Uncertainty
+        - label: Preserve Mechanical Diversity
+        - label: Improve Technical Reliability
+        - label: Improve Accessibility
+        - label: Improve Playtesting and Evaluation
+
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Example Use Case
+      description: Provide a practical example of how the proposed feature would be used.
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternative Solutions
+      description: Describe alternative approaches or existing workarounds, if applicable.
+
+  - type: textarea
+    id: consequences
+    attributes:
+      label: Potential Drawbacks
+      description: Consider possible technical limitations, balancing concerns or unintended consequences.
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Suggested Priority
+      description: This is your personal assessment, not an official development priority.
+      options:
+        - Critical - Prevents meaningful use
+        - High - Significant improvement
+        - Medium - Useful additional functionality
+        - Low - Convenience or cosmetic improvement
+        - Future consideration
+    validations:
+      required: true
+
+  - type: dropdown
+    id: contribution
+    attributes:
+      label: Contribution Interest
+      description: Would you be interested in helping develop or evaluate this feature?
+      options:
+        - Yes - Software development
+        - Yes - Playtesting
+        - Yes - Documentation
+        - Yes - Design discussion
+        - Yes - Other contribution
+        - No - Suggestion only
+        - Undecided
+
+  - type: textarea
+    id: supporting-material
+    attributes:
+      label: Supporting Material
+      description: Attach relevant screenshots, mockups, examples or references if available.
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Information
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have checked the existing issues and development roadmap.
+          required: true
+        - label: I understand that submitting a feature request does not guarantee its implementation.
+          required: true
+        - label: I have removed personal information and private network credentials from supporting files.
+          required: true

@@ -1,0 +1,22 @@
+blank_issues_enabled: false
+
+contact_links:
+  - name: Project Limit Five - Rulebook
+    url: https://github.com/ghostr4z3r-ST/Project-Limit-Five/blob/main/docs/RULEBOOK.md
+    about: Read the official Project Limit Five ruleset.
+
+  - name: Frequently Asked Questions
+    url: https://github.com/ghostr4z3r-ST/Project-Limit-Five/blob/main/docs/FAQ.md
+    about: Find answers to frequently asked questions.
+
+  - name: Known Issues and Limitations
+    url: https://github.com/ghostr4z3r-ST/Project-Limit-Five/blob/main/docs/KNOWN_ISSUES.md
+    about: Check known issues before submitting a new report.
+
+  - name: Development Roadmap
+    url: https://github.com/ghostr4z3r-ST/Project-Limit-Five/blob/main/docs/ROADMAP.md
+    about: Explore planned features and development milestones.
+
+  - name: Contribution Guidelines
+    url: https://github.com/ghostr4z3r-ST/Project-Limit-Five/blob/main/CONTRIBUTING.md
+    about: Learn how to contribute to Project Limit Five.

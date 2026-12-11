@@ -1,0 +1,295 @@
+name: Balance and Gameplay Feedback
+description: Share gameplay observations, strategic discoveries or potential balancing concerns.
+title: "[BALANCE]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Project Limit Five is an experimental alternative ruleset.
+
+        Positive and negative gameplay experiences are equally valuable.
+
+        Please distinguish between individual observations and
+        broader conclusions about format balance.
+
+  - type: input
+    id: project-version
+    attributes:
+      label: Project Limit Five Version
+      placeholder: "0.8.16"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Testing Environment
+      options:
+        - Digital - Local
+        - Digital - Host
+        - Digital - Guest
+        - Physical Gameplay
+        - Theoretical Analysis
+    validations:
+      required: true
+
+  - type: dropdown
+    id: feedback-category
+    attributes:
+      label: Feedback Category
+      options:
+        - General Gameplay Experience
+        - Archetype Balance
+        - Summoning Point Budget
+        - Weighted Summoning Costs
+        - Resource Management
+        - Going First / Going Second
+        - Combo Strategies
+        - Control Strategies
+        - Hand Trap Efficiency
+        - Floodgate Efficiency
+        - Mechanical Diversity
+        - Player Interaction
+        - Strategic Discovery
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: player-deck
+    attributes:
+      label: Your Deck or Archetype
+      placeholder: "Example - Blue-Eyes"
+
+  - type: input
+    id: opponent-deck
+    attributes:
+      label: Opposing Deck or Archetype
+      placeholder: "Example - Dark Magician"
+
+  - type: input
+    id: card-pool
+    attributes:
+      label: Card Pool and Banlist
+      placeholder: "Example - TCG, applicable banlist date"
+
+  - type: dropdown
+    id: deck-adaptation
+    attributes:
+      label: Deck Adaptation
+      options:
+        - Existing deck without modifications
+        - Existing deck adapted to Limit Five
+        - Deck specifically designed for Limit Five
+        - Multiple deck versions tested
+        - Not applicable
+    validations:
+      required: true
+
+  - type: dropdown
+    id: duel-count
+    attributes:
+      label: Number of Duels Played
+      options:
+        - No duels - theoretical analysis
+        - 1 duel
+        - 2-5 duels
+        - 6-10 duels
+        - 11-25 duels
+        - 26-50 duels
+        - More than 50 duels
+    validations:
+      required: true
+
+  - type: textarea
+    id: results
+    attributes:
+      label: Matchup Results
+      description: Provide results where available.
+      placeholder: |
+        Going first - Wins / Losses:
+        Going second - Wins / Losses:
+        Average duel duration:
+        Average number of turns:
+
+  - type: textarea
+    id: baseline
+    attributes:
+      label: Comparison with Standard Yu-Gi-Oh!
+      description: Describe relevant differences compared with the official ruleset.
+
+  - type: textarea
+    id: observations
+    attributes:
+      label: Gameplay Observations
+      description: Describe your observations and explain why they are relevant.
+    validations:
+      required: true
+
+  - type: textarea
+    id: sp-decisions
+    attributes:
+      label: Summoning Point Decisions
+      description: Describe situations in which SP management influenced your decisions.
+      placeholder: |
+        Important SP-related decision:
+        Alternative summoning options:
+        Resources deliberately preserved:
+        Consequences of the decision:
+
+  - type: dropdown
+    id: execution-complexity
+    attributes:
+      label: Execution Complexity
+      description: Compared with standard Yu-Gi-Oh!, how did the complexity of executing summoning sequences change?
+      options:
+        - Significantly decreased
+        - Slightly decreased
+        - Remained approximately unchanged
+        - Slightly increased
+        - Significantly increased
+        - Unable to evaluate
+
+  - type: dropdown
+    id: decision-complexity
+    attributes:
+      label: Decision Complexity
+      description: How did the difficulty of choosing between meaningful strategic alternatives change?
+      options:
+        - Significantly decreased
+        - Slightly decreased
+        - Remained approximately unchanged
+        - Slightly increased
+        - Significantly increased
+        - Unable to evaluate
+
+  - type: dropdown
+    id: strategic-uncertainty
+    attributes:
+      label: Strategic Uncertainty
+      description: How did the need to adapt to changing game states and uncertain outcomes change?
+      options:
+        - Significantly decreased
+        - Slightly decreased
+        - Remained approximately unchanged
+        - Slightly increased
+        - Significantly increased
+        - Unable to evaluate
+
+  - type: dropdown
+    id: interaction
+    attributes:
+      label: Player Interaction
+      description: How did meaningful player interaction change?
+      options:
+        - Significantly decreased
+        - Slightly decreased
+        - Remained approximately unchanged
+        - Slightly increased
+        - Significantly increased
+        - Unable to evaluate
+
+  - type: dropdown
+    id: strategic-freedom
+    attributes:
+      label: Strategic Freedom
+      options:
+        - 1 - Very poor
+        - 2 - Poor
+        - 3 - Neutral or mixed
+        - 4 - Good
+        - 5 - Very good
+        - Unable to evaluate
+
+  - type: dropdown
+    id: decision-relevance
+    attributes:
+      label: Decision Relevance
+      options:
+        - 1 - Very poor
+        - 2 - Poor
+        - 3 - Neutral or mixed
+        - 4 - Good
+        - 5 - Very good
+        - Unable to evaluate
+
+  - type: dropdown
+    id: perceived-fairness
+    attributes:
+      label: Perceived Fairness
+      options:
+        - 1 - Very poor
+        - 2 - Poor
+        - 3 - Neutral or mixed
+        - 4 - Good
+        - 5 - Very good
+        - Unable to evaluate
+
+  - type: dropdown
+    id: enjoyment
+    attributes:
+      label: Overall Enjoyment
+      options:
+        - 1 - Very poor
+        - 2 - Poor
+        - 3 - Neutral or mixed
+        - 4 - Good
+        - 5 - Very good
+        - Unable to evaluate
+
+  - type: dropdown
+    id: accessibility
+    attributes:
+      label: Rules Accessibility
+      options:
+        - 1 - Very poor
+        - 2 - Poor
+        - 3 - Neutral or mixed
+        - 4 - Good
+        - 5 - Very good
+        - Unable to evaluate
+
+  - type: textarea
+    id: balance-concerns
+    attributes:
+      label: Potential Balancing Concerns
+      description: Describe any strategies, mechanics or interactions that appear disproportionately strong or weak.
+
+  - type: textarea
+    id: strategic-discoveries
+    attributes:
+      label: Strategic Discoveries
+      description: Describe new combinations, alternative strategies or unexpected opportunities created by the SP system.
+
+  - type: textarea
+    id: proposed-changes
+    attributes:
+      label: Suggested Changes
+      description: Optional. Explain any proposed adjustment and its intended gameplay effect.
+
+  - type: textarea
+    id: unintended-consequences
+    attributes:
+      label: Potential Unintended Consequences
+      description: If you propose a change, consider how it could affect other strategies or mechanics.
+
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Supporting Material
+      description: Attach decklists, screenshots, replays or gameplay statistics if available.
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Comments
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have distinguished individual observations from broader balancing conclusions.
+          required: true
+        - label: I have removed personal information and private network credentials from supporting files.
+          required: true

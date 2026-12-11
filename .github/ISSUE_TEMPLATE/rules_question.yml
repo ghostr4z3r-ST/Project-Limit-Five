@@ -1,0 +1,144 @@
+name: Rules Question
+description: Discuss a rules interaction or request clarification of the Limit Five ruleset.
+title: "[RULES]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Project Limit Five preserves the existing Yu-Gi-Oh!
+        ruleset wherever it is not explicitly modified.
+
+        Please distinguish between official rules, Limit Five
+        rules and observed software behaviour.
+
+        An observed software interaction does not automatically
+        establish a correct ruling.
+
+  - type: input
+    id: project-version
+    attributes:
+      label: Project Limit Five Version
+      placeholder: "0.8.16"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Testing Environment
+      options:
+        - Digital - Local
+        - Digital - Host
+        - Digital - Guest
+        - Physical Gameplay
+        - Theoretical Rules Discussion
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Rules Category
+      options:
+        - General SP Accounting
+        - Weighted Summoning Costs
+        - Fusion Summoning
+        - Ritual Summoning
+        - Synchro Summoning
+        - Xyz Summoning
+        - Pendulum Summoning
+        - Link Summoning
+        - Simultaneous Special Summoning
+        - Chain Resolution
+        - Activation Requirements
+        - Summon Negation
+        - Turn Reset
+        - Summoning to the Opponent's Field
+        - Modified Monster Characteristics
+        - Exceptional Card Interaction
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: cards
+    attributes:
+      label: Cards Involved
+      description: Include the relevant card names and effects.
+      placeholder: |
+        Card 1:
+        Card 2:
+        Relevant card effects:
+
+  - type: textarea
+    id: game-state
+    attributes:
+      label: Relevant Game State
+      description: Describe the conditions under which the interaction occurs.
+      placeholder: |
+        Current turn:
+        Current phase:
+        Player A SP:
+        Player B SP:
+        Active effects:
+        Relevant previous actions:
+
+  - type: textarea
+    id: rules-reference
+    attributes:
+      label: Relevant Rules
+      description: Reference applicable official rulings or sections of the Limit Five Rulebook.
+      placeholder: |
+        Official Yu-Gi-Oh! ruling:
+        Limit Five Rulebook section:
+        Additional references:
+
+  - type: textarea
+    id: question
+    attributes:
+      label: Rules Question
+      description: Explain the interaction that requires clarification.
+    validations:
+      required: true
+
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed Software Behaviour
+      description: If applicable, describe how the current implementation handles the interaction.
+
+  - type: textarea
+    id: interpretation
+    attributes:
+      label: Proposed Interpretation
+      description: How do you think the interaction should be resolved, and why?
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternative Interpretations
+      description: Describe other possible interpretations, if applicable.
+
+  - type: textarea
+    id: consequences
+    attributes:
+      label: Potential Gameplay Consequences
+      description: Explain how different interpretations could affect gameplay or rules consistency.
+
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Supporting Material
+      description: Attach relevant screenshots, replays or ruling references if available.
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have checked the Rulebook and existing issues.
+          required: true
+        - label: I understand that observed software behaviour does not automatically establish a correct ruling.
+          required: true
+        - label: I have removed personal information and private network credentials from supporting files.
+          required: true

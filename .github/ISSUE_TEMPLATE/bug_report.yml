@@ -1,0 +1,168 @@
+name: Technical Bug Report
+description: Report a technical problem with Project Limit Five.
+title: "[BUG]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve Project Limit Five.
+
+        Please provide enough information to reproduce the issue.
+
+        Do not include personal information, private network
+        addresses or session tokens.
+
+  - type: input
+    id: project-version
+    attributes:
+      label: Project Limit Five Version
+      placeholder: "0.8.16"
+    validations:
+      required: true
+
+  - type: input
+    id: edopro-version
+    attributes:
+      label: EDOPro Version
+      placeholder: "Enter your EDOPro version"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: operating-system
+    attributes:
+      label: Operating System
+      options:
+        - Windows 11
+        - Windows 10
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: play-mode
+    attributes:
+      label: Play Mode
+      options:
+        - Local
+        - Host
+        - Guest
+        - Installation / Control Center
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: starting-player
+    attributes:
+      label: Starting Player
+      options:
+        - I went first
+        - My opponent went first
+        - Not applicable
+        - Unknown
+    validations:
+      required: true
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: Affected Component
+      options:
+        - SP Accounting
+        - Summoning Restrictions
+        - Turn Reset
+        - Chain Resolution
+        - Simultaneous Summoning
+        - Pendulum Summoning
+        - SP Overlay
+        - Control Center
+        - Installation
+        - Multiplayer
+        - Activation / Deactivation
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: cards
+    attributes:
+      label: Cards Involved
+      description: List the relevant cards, if applicable.
+      placeholder: |
+        Card 1:
+        Card 2:
+        Card 3:
+
+  - type: textarea
+    id: game-state
+    attributes:
+      label: Relevant Game State
+      description: Describe the turn, phase and available SP.
+      placeholder: |
+        Turn:
+        Phase:
+        Player A SP:
+        Player B SP:
+        Relevant field conditions:
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behaviour
+      description: What should have happened?
+    validations:
+      required: true
+
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed Behaviour
+      description: What actually happened?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: Reproduction Frequency
+      options:
+        - Every time
+        - Frequently
+        - Occasionally
+        - Only once
+        - Unknown
+    validations:
+      required: true
+
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Screenshots, Logs or Replays
+      description: Attach relevant files if available.
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Information
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have checked the existing issues and known limitations.
+          required: true
+        - label: I have removed personal information and private network credentials.
+          required: true

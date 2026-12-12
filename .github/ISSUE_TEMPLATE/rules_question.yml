@@ -1,6 +1,7 @@
 name: Rules Question
 description: Discuss a rules interaction or request clarification of the Limit Five ruleset.
 title: "[RULES]: "
+labels: ["type: rules", "status: needs review"]
 body:
   - type: markdown
     attributes:

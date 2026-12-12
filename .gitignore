@@ -221,3 +221,55 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ==================================================
+# PROJECT LIMIT FIVE
+# ==================================================
+
+# Generated build directories
+/build_work/
+/Release/
+/build/
+/dist/
+
+# Generated Windows releases
+/LimitFive_v*_Windows_x64.zip
+*.exe
+*.spec
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Local Python environments
+.venv/
+venv/
+
+# Local configuration
+settings.json
+user_configs.json
+user_configs.limitfive-backup-*.json
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Local testing directories
+/test_output/
+/local_test/

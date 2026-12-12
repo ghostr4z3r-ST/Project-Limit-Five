@@ -1,0 +1,2 @@
+# Build dependency; exact tested version has not yet been recorded.
+pyinstaller

@@ -1,6 +1,7 @@
 name: Technical Bug Report
 description: Report a technical problem with Project Limit Five.
 title: "[BUG]: "
+labels: ["type: bug", "status: needs review"]
 body:
   - type: markdown
     attributes:

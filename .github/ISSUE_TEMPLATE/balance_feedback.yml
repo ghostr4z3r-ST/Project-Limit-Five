@@ -1,6 +1,7 @@
 name: Balance and Gameplay Feedback
 description: Share gameplay observations, strategic discoveries or potential balancing concerns.
 title: "[BALANCE]: "
+labels: ["type: balance", "status: needs review"]
 body:
   - type: markdown
     attributes:

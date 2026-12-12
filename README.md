@@ -4,9 +4,10 @@
 
 **An alternative Yu-Gi-Oh! ruleset.**
 
-![Development Status](https://img.shields.io/badge/Status-Pre--Alpha-orange)
+![Development Status](https://img.shields.io/badge/Status-Public%20Alpha-orange)
 ![Version](https://img.shields.io/badge/Version-0.8.16-blue)
 ![Platform](https://img.shields.io/badge/Platform-EDOPro-green)
+[![Download Public Alpha](https://img.shields.io/badge/Download-Public%20Alpha%20v0.8.16-brightgreen?style=for-the-badge&logo=github)](https://github.com/ghostr4z3r-ST/Project-Limit-Five/releases/tag/v0.8.16-alpha)
 
 ---
 
@@ -203,13 +204,37 @@ The current version is not considered a finished competitive format.
 
 ## Getting Started
 
-The first public Windows test release is currently being prepared.
+Project Limit Five is now available for public playtesting.
 
-Once available, the release package will include the Limit Five Control Center and the required project files.
+### Download
 
-An existing EDOPro installation will be required.
+[Download Project Limit Five v0.8.16 Public Alpha](https://github.com/ghostr4z3r-ST/Project-Limit-Five/releases/tag/v0.8.16-alpha)
 
-Detailed installation instructions will be provided alongside the first public release.
+### Installation
+
+1. Download the Windows release package.
+2. Extract the ZIP archive.
+3. Launch the Project Limit Five Control Center.
+4. Select your existing EDOPro installation directory.
+5. Follow the installation instructions.
+6. Activate Project Limit Five and start playing.
+
+An existing EDOPro installation is required.
+
+For detailed instructions, see the
+[Installation Guide](docs/INSTALLATION.md).
+
+### Public Alpha
+
+Project Limit Five is currently available as an
+experimental Public Alpha.
+
+Community playtesting, constructive criticism,
+strategic discoveries and bug reports are welcome.
+
+Help us explore a different way to play Yu-Gi-Oh!
+
+**Less Solitaire. More Duel.**
 
 ---
 

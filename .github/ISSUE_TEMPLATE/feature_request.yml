@@ -1,6 +1,7 @@
 name: Feature Request
 description: Suggest an improvement or new feature for Project Limit Five.
 title: "[FEATURE]: "
+labels: ["type: feature", "status: needs review"]
 body:
   - type: markdown
     attributes:

@@ -38,6 +38,34 @@ documented separately wherever possible.
 
 ---
 
+
+## [0.8.17] — Pre-Alpha Hotfix
+
+### Fixed
+
+- Fixed an SP overflow involving Number 42: Galaxy Tomahawk.
+- Added combined SP validation for mandatory maximum-cardinality Token summons.
+- Added dynamic recalculation of required SP during Chain resolution.
+- Corrected the handling of multiple Lua return values during Monster Zone calculations.
+
+### Validation
+
+- Successful Token summon with sufficient SP.
+- Activation blocked when the required SP exceeds the available budget.
+- Resolution blocked when changes to available Monster Zones cause the required SP to exceed the remaining budget.
+- Correct SP accounting after successful group summons.
+
+All three dedicated regression scenarios passed initial developer testing.
+
+### Ruleset
+
+- No changes to the Summoning Point ruleset.
+- No changes to SP budgets or summon cost thresholds.
+- No modifications to original card scripts.
+
+---
+
+
 ## [0.8.16] — Pre-Alpha
 
 ### Added
